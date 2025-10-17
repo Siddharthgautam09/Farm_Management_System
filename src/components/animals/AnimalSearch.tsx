@@ -23,7 +23,7 @@ export default function AnimalSearch() {
         type="text"
         placeholder="Enter Animal ID..."
         value={animalId}
-        onChange={(e) => setAnimalId(e.target.value)}
+        onChange={(e: React.ChangeEvent<HTMLInputElement>) => setAnimalId(e.target.value)}
         className="flex-1"
       />
       <Button type="submit" size="icon">

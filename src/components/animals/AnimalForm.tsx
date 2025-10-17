@@ -121,7 +121,7 @@ export default function AnimalForm({ onSubmit, defaultValues }: AnimalFormProps)
           <FormField
             control={form.control}
             name="weight_entry"
-            render={({ field }) => (
+            render={({ field }: { field: any }) => (
               <FormItem>
                 <FormLabel>Entry Weight (kg)</FormLabel>
                 <FormControl>
@@ -130,7 +130,9 @@ export default function AnimalForm({ onSubmit, defaultValues }: AnimalFormProps)
                     step="0.1"
                     placeholder="0.0"
                     {...field}
-                    onChange={(e) => field.onChange(parseFloat(e.target.value))}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                      field.onChange(parseFloat(e.target.value))
+                    }
                   />
                 </FormControl>
                 <FormMessage />
@@ -141,7 +143,7 @@ export default function AnimalForm({ onSubmit, defaultValues }: AnimalFormProps)
           <FormField
             control={form.control}
             name="age"
-            render={({ field }) => (
+            render={({ field }: { field: any }) => (
               <FormItem>
                 <FormLabel>Age (months)</FormLabel>
                 <FormControl>
@@ -149,7 +151,9 @@ export default function AnimalForm({ onSubmit, defaultValues }: AnimalFormProps)
                     type="number"
                     placeholder="0"
                     {...field}
-                    onChange={(e) => field.onChange(parseInt(e.target.value))}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                      field.onChange(parseInt(e.target.value))
+                    }
                   />
                 </FormControl>
                 <FormMessage />
@@ -162,7 +166,7 @@ export default function AnimalForm({ onSubmit, defaultValues }: AnimalFormProps)
           <FormField
             control={form.control}
             name="calf_price"
-            render={({ field }) => (
+            render={({ field }: { field: any }) => (
               <FormItem>
                 <FormLabel>Calf Price</FormLabel>
                 <FormControl>
@@ -171,7 +175,9 @@ export default function AnimalForm({ onSubmit, defaultValues }: AnimalFormProps)
                     step="0.01"
                     placeholder="0.00"
                     {...field}
-                    onChange={(e) => field.onChange(parseFloat(e.target.value))}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                      field.onChange(parseFloat(e.target.value))
+                    }
                   />
                 </FormControl>
                 <FormMessage />
@@ -182,7 +188,7 @@ export default function AnimalForm({ onSubmit, defaultValues }: AnimalFormProps)
           <FormField
             control={form.control}
             name="room_no"
-            render={({ field }) => (
+            render={({ field }: { field: any }) => (
               <FormItem>
                 <FormLabel>Room Number</FormLabel>
                 <FormControl>
@@ -190,7 +196,9 @@ export default function AnimalForm({ onSubmit, defaultValues }: AnimalFormProps)
                     type="number"
                     placeholder="0"
                     {...field}
-                    onChange={(e) => field.onChange(parseInt(e.target.value))}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                      field.onChange(parseInt(e.target.value))
+                    }
                   />
                 </FormControl>
                 <FormMessage />

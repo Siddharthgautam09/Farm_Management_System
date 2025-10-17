@@ -1,6 +1,6 @@
-import { createServerClient, type CookieOptions } from '@supabase/ssr';
+import { createServerClient } from '@supabase/ssr';
 import { cookies } from 'next/headers';
-import { Database } from '@/types/database.types';
+import type { Database } from '@/types/database.types';
 
 export const createClient = () => {
   const cookieStore = cookies();

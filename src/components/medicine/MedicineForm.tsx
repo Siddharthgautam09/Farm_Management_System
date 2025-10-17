@@ -129,7 +129,7 @@ export default function MedicineForm({ animalId, onSubmit, onCancel }: MedicineF
           <FormField
             control={form.control}
             name="dose"
-            render={({ field }) => (
+            render={({ field }: { field: any }) => (
               <FormItem>
                 <FormLabel>Dose</FormLabel>
                 <FormControl>
@@ -138,7 +138,7 @@ export default function MedicineForm({ animalId, onSubmit, onCancel }: MedicineF
                     step="0.1"
                     placeholder="0.0"
                     {...field}
-                    onChange={(e) => field.onChange(parseFloat(e.target.value))}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) => field.onChange(parseFloat(e.target.value))}
                   />
                 </FormControl>
                 <FormMessage />
@@ -149,7 +149,7 @@ export default function MedicineForm({ animalId, onSubmit, onCancel }: MedicineF
           <FormField
             control={form.control}
             name="volume"
-            render={({ field }) => (
+            render={({ field }: { field: any }) => (
               <FormItem>
                 <FormLabel>Volume</FormLabel>
                 <FormControl>
@@ -158,7 +158,7 @@ export default function MedicineForm({ animalId, onSubmit, onCancel }: MedicineF
                     step="0.1"
                     placeholder="0.0"
                     {...field}
-                    onChange={(e) => field.onChange(parseFloat(e.target.value))}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) => field.onChange(parseFloat(e.target.value))}
                   />
                 </FormControl>
                 <FormMessage />
@@ -169,7 +169,7 @@ export default function MedicineForm({ animalId, onSubmit, onCancel }: MedicineF
           <FormField
             control={form.control}
             name="total_price"
-            render={({ field }) => (
+            render={({ field }: { field: any }) => (
               <FormItem>
                 <FormLabel>Price</FormLabel>
                 <FormControl>
@@ -178,7 +178,7 @@ export default function MedicineForm({ animalId, onSubmit, onCancel }: MedicineF
                     step="0.01"
                     placeholder="0.00"
                     {...field}
-                    onChange={(e) => field.onChange(parseFloat(e.target.value))}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) => field.onChange(parseFloat(e.target.value))}
                   />
                 </FormControl>
                 <FormMessage />
@@ -191,7 +191,7 @@ export default function MedicineForm({ animalId, onSubmit, onCancel }: MedicineF
           <FormField
             control={form.control}
             name="treatment_days"
-            render={({ field }) => (
+            render={({ field }: { field: any }) => (
               <FormItem>
                 <FormLabel>Treatment Days</FormLabel>
                 <FormControl>
@@ -199,7 +199,7 @@ export default function MedicineForm({ animalId, onSubmit, onCancel }: MedicineF
                     type="number"
                     placeholder="0"
                     {...field}
-                    onChange={(e) => field.onChange(parseInt(e.target.value))}
+                    onChange={(e: React.ChangeEvent<HTMLInputElement>) => field.onChange(parseInt(e.target.value))}
                   />
                 </FormControl>
                 <FormMessage />
